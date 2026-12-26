@@ -1,5 +1,7 @@
 # Magpie User Manual
 
+> **Magpie 1.20** · [Read online](https://rowenazireael.github.io/Magpie-privacy/en.html) · [Download PDF](https://rowenazireael.github.io/Magpie-privacy/Magpie_1.20_EN.pdf) · [中文版](https://rowenazireael.github.io/Magpie-privacy/)
+
 Version 1.13 · iPhone, iPad and Mac · iOS / iPadOS 26.0 or later
 
 Last updated: 18 October 2026

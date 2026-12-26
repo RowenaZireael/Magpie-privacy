@@ -1,5 +1,7 @@
 # Magpie 用户手册
 
+> **Magpie 1.20**　[在线阅读](https://rowenazireael.github.io/Magpie-privacy/) · [下载中文 PDF](https://rowenazireael.github.io/Magpie-privacy/Magpie_1.20_CN.pdf) · [English](https://rowenazireael.github.io/Magpie-privacy/en.html)
+
 适用版本：1.13 · iPhone、iPad 与 Mac · iOS / iPadOS 26.0 及以上
 
 更新日期：2026 年 10 月 18 日
