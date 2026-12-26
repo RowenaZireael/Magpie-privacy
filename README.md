@@ -15,3 +15,11 @@ If the user configures SSH remote browsing, saved host profile information is st
 Magpie does not collect or retain user files on developer-operated servers. Users can delete local files, saved server profiles, and stored credentials through the app or iOS system controls.
 
 Magpie does not sell user data and does not share user files with the developer.
+
+---
+
+## Magpie 1.20 User Manual / 用户手册
+
+**English** · [Read online](https://rowenazireael.github.io/Magpie-privacy/en.html) · [Download PDF](https://rowenazireael.github.io/Magpie-privacy/Magpie_1.20_EN.pdf)
+
+**中文** · [在线阅读](https://rowenazireael.github.io/Magpie-privacy/) · [下载 PDF](https://rowenazireael.github.io/Magpie-privacy/Magpie_1.20_CN.pdf)
