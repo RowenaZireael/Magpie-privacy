@@ -1,0 +1,213 @@
+{
+  "fps": 30,
+  "frames": 4500,
+  "duration_seconds": 150,
+  "chapters": [
+    {
+      "start": 0,
+      "end": 6,
+      "zh": "甲醇 HOMO 的两个等值",
+      "en": "Methanol HOMO at two isovalues"
+    },
+    {
+      "start": 6,
+      "end": 17,
+      "zh": "打开本地波函数文件",
+      "en": "Open a local wavefunction"
+    },
+    {
+      "start": 17,
+      "end": 36,
+      "zh": "切换甲醇的 HOMO 和 LUMO",
+      "en": "Switch between the HOMO and LUMO of methanol"
+    },
+    {
+      "start": 36,
+      "end": 56,
+      "zh": "输入等值",
+      "en": "Enter an isovalue"
+    },
+    {
+      "start": 56,
+      "end": 72,
+      "zh": "导出 9 号轨道的 CUBE 文件",
+      "en": "Export orbital 9 as a CUBE file"
+    },
+    {
+      "start": 72,
+      "end": 108,
+      "zh": "重新导入 CUBE 文件",
+      "en": "Reimport the CUBE file"
+    },
+    {
+      "start": 108,
+      "end": 150,
+      "zh": "比较卟啉镁的 86 号和 87 号轨道",
+      "en": "Compare orbitals 86 and 87 of magnesium porphyrin"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.6,
+      "zh": "甲醇 9 号轨道（HOMO），等值分别取 0.05 和 0.025。",
+      "en": "Methanol HOMO (orbital 9) at isovalues of 0.05 and 0.025."
+    },
+    {
+      "start": 6,
+      "end": 11.2,
+      "zh": "在 Magpie 左侧选 Local，打开 Local Files。",
+      "en": "In the Magpie sidebar, select Local, then Local Files."
+    },
+    {
+      "start": 11.5,
+      "end": 16.6,
+      "zh": "打开随应用提供的甲醇波函数文件 methanol.mwfn。",
+      "en": "Open methanol.mwfn, the sample wavefunction included with Magpie."
+    },
+    {
+      "start": 17,
+      "end": 21.6,
+      "zh": "点顶栏 ± 右侧的图标，展开 Molecular Orbitals。",
+      "en": "Tap the icon to the right of ± to open Molecular Orbitals."
+    },
+    {
+      "start": 21.9,
+      "end": 27.2,
+      "zh": "9 号 HOMO 的 Occ. 为 2.000，10 号 LUMO 为 0.000。",
+      "en": "Occ. reads 2.000 for the HOMO (9) and 0.000 for the LUMO (10)."
+    },
+    {
+      "start": 27.5,
+      "end": 31.3,
+      "zh": "选中 9 号，在画布上双指捏合，缩小模型。",
+      "en": "Select orbital 9 and pinch inward on the canvas to zoom out."
+    },
+    {
+      "start": 31.6,
+      "end": 35.7,
+      "zh": "切换到 10 号时，视角和缩放比例保持不变。",
+      "en": "Switching to orbital 10 preserves the view and zoom level."
+    },
+    {
+      "start": 36,
+      "end": 40.6,
+      "zh": "选回 9 号。下方的 Isovalue 当前为 0.05000。",
+      "en": "Return to orbital 9. Isovalue below the canvas reads 0.05000."
+    },
+    {
+      "start": 40.9,
+      "end": 47.2,
+      "zh": "点滑块右端的数值，选中原值，输入 0.025 后按回车。",
+      "en": "Select the number to the right of the slider, enter 0.025 and press Return."
+    },
+    {
+      "start": 47.5,
+      "end": 50.9,
+      "zh": "本片正相位用橙色，负相位用紫色。",
+      "en": "Positive phase is orange. Negative phase is purple."
+    },
+    {
+      "start": 51.2,
+      "end": 55.8,
+      "zh": "虚线标出等值为 0.050 时羟基附近的轮廓。",
+      "en": "The dashed line traces the 0.050 contour near the OH group."
+    },
+    {
+      "start": 56,
+      "end": 59.4,
+      "zh": "画布上的分享按钮用于导出三维模型。",
+      "en": "The Share button on the canvas exports a 3D model."
+    },
+    {
+      "start": 59.7,
+      "end": 64.7,
+      "zh": "点轨道列表上方的分享按钮，导出当前轨道的 CUBE 文件。",
+      "en": "To export a CUBE file for this orbital, tap Share above the orbital list."
+    },
+    {
+      "start": 65,
+      "end": 71.6,
+      "zh": "选 Save to Files。这里存到 On My iPad，再点 Save。",
+      "en": "Choose Save to Files, select On My iPad and tap Save."
+    },
+    {
+      "start": 72,
+      "end": 76.9,
+      "zh": "回到 Local，点齿轮右侧的导入按钮。",
+      "en": "Back in Local, tap Import to the right of the gear."
+    },
+    {
+      "start": 77.2,
+      "end": 82.5,
+      "zh": "选中 On My iPad 中的 methanol_9，点 Open。",
+      "en": "Choose On My iPad. Select methanol_9 and tap Open."
+    },
+    {
+      "start": 82.8,
+      "end": 86.6,
+      "zh": "打开列表中新增的 methanol_9.cub。",
+      "en": "Open methanol_9.cub in the local file list."
+    },
+    {
+      "start": 86.9,
+      "end": 91.2,
+      "zh": "在 Cube Visualization 中选 Molecular Orbital。",
+      "en": "Under Cube Visualization, select Molecular Orbital."
+    },
+    {
+      "start": 91.6,
+      "end": 97,
+      "zh": "导出时设的是 0.025，打开 CUBE 后默认显示 0.05000。",
+      "en": "The isovalue was 0.025 before export. The file opens at 0.05000."
+    },
+    {
+      "start": 97.3,
+      "end": 102.1,
+      "zh": "把等值调回 0.025，复现导出前的等值面。",
+      "en": "Set it back to 0.025 to reproduce the original isosurface."
+    },
+    {
+      "start": 102.4,
+      "end": 107.6,
+      "zh": "CUBE 保存的是网格上的轨道振幅，等值可以重新指定。",
+      "en": "The CUBE stores orbital amplitudes on a grid, so the isovalue stays editable."
+    },
+    {
+      "start": 108,
+      "end": 112.9,
+      "zh": "接下来打开已导入的卟啉镁波函数 porphyrin.mwfn。",
+      "en": "Now open porphyrin.mwfn, a separately imported magnesium porphyrin file."
+    },
+    {
+      "start": 113.2,
+      "end": 117.9,
+      "zh": "在这份文件里，86 号是 HOMO，87 号是 LUMO。",
+      "en": "In this file, the HOMO is orbital 86 and the LUMO is 87."
+    },
+    {
+      "start": 118.2,
+      "end": 123.2,
+      "zh": "选中 86 号，把等值设为 0.025。",
+      "en": "Select orbital 86 and set the isovalue to 0.025."
+    },
+    {
+      "start": 123.6,
+      "end": 129.4,
+      "zh": "在 86 和 87 号之间切换，沿用同一个等值。",
+      "en": "Switch between 86 and 87 at the same isovalue."
+    },
+    {
+      "start": 132.2,
+      "end": 137.7,
+      "zh": "收起轨道列表和底部面板，在画布上拖动，旋转 87 号轨道。",
+      "en": "Hide the orbital list and bottom panel, then drag to rotate orbital 87."
+    },
+    {
+      "start": 144.4,
+      "end": 149.6,
+      "zh": "在这个视角下，87 号轨道的长瓣集中在环的左右两侧。",
+      "en": "In this view, the long lobes of orbital 87 lie to the left and right of the ring."
+    }
+  ]
+}
