@@ -1,4 +1,4 @@
-! wB97X-D4 def2-TZVPP TightSCF SP
+! wB97M-V def2-TZVPP TightSCF SP
 %pal nprocs 2 end
 %maxcore 2048
 
