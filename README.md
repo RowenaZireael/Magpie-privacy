@@ -18,8 +18,8 @@ Magpie does not sell user data and does not share user files with the developer.
 
 ---
 
-## Magpie 1.20 User Manual / 用户手册
+## Magpie 1.21 User Manual / 用户手册
 
-**English** · [Read online](https://rowenazireael.github.io/Magpie-privacy/en.html) · [Download PDF](https://rowenazireael.github.io/Magpie-privacy/Magpie_1.20_EN.pdf)
+**English** · [Read online](https://rowenazireael.github.io/Magpie-privacy/en.html) · [Download PDF](https://rowenazireael.github.io/Magpie-privacy/Magpie_1.21_EN.pdf)
 
-**中文** · [在线阅读](https://rowenazireael.github.io/Magpie-privacy/) · [下载 PDF](https://rowenazireael.github.io/Magpie-privacy/Magpie_1.20_CN.pdf)
+**中文** · [在线阅读](https://rowenazireael.github.io/Magpie-privacy/) · [下载 PDF](https://rowenazireael.github.io/Magpie-privacy/Magpie_1.21_CN.pdf)
