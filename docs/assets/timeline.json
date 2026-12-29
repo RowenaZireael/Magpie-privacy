@@ -56,14 +56,14 @@
     {
       "start": 6,
       "end": 11.2,
-      "zh": "在 Magpie 左侧选 Local，打开 Local Files。",
-      "en": "In the Magpie sidebar, select Local, then Local Files."
+      "zh": "视频从 Local 里的文件列表开始。",
+      "en": "The video starts in Local Files."
     },
     {
       "start": 11.5,
       "end": 16.6,
-      "zh": "打开随应用提供的甲醇波函数文件 methanol.mwfn。",
-      "en": "Open methanol.mwfn, the sample wavefunction included with Magpie."
+      "zh": "这里用甲醇的波函数演示如何查看前线轨道。",
+      "en": "This example uses the wavefunction of methanol."
     },
     {
       "start": 17,
@@ -80,20 +80,20 @@
     {
       "start": 27.5,
       "end": 31.3,
-      "zh": "选中 9 号，在画布上双指捏合，缩小模型。",
-      "en": "Select orbital 9 and pinch inward on the canvas to zoom out."
+      "zh": "画面显示的是 HOMO。双指捏合可以缩小模型。",
+      "en": "The HOMO is selected. Pinch to zoom out."
     },
     {
       "start": 31.6,
       "end": 35.7,
-      "zh": "切换到 10 号时，视角和缩放比例保持不变。",
-      "en": "Switching to orbital 10 preserves the view and zoom level."
+      "zh": "切换到 LUMO，视角和缩放比例保持不变。",
+      "en": "Switching to the LUMO keeps the same view and scale."
     },
     {
       "start": 36,
       "end": 40.6,
-      "zh": "选回 9 号。下方的 Isovalue 当前为 0.05000。",
-      "en": "Return to orbital 9. Isovalue below the canvas reads 0.05000."
+      "zh": "回到 HOMO，当前等值为 0.05000。",
+      "en": "Back on the HOMO, the isovalue is 0.05000."
     },
     {
       "start": 40.9,
@@ -140,14 +140,14 @@
     {
       "start": 77.2,
       "end": 82.5,
-      "zh": "选中 On My iPad 中的 methanol_9，点 Open。",
-      "en": "Choose On My iPad. Select methanol_9 and tap Open."
+      "zh": "这里选的是上一步保存的轨道文件。",
+      "en": "Select the orbital file you just saved and tap Open."
     },
     {
       "start": 82.8,
       "end": 86.6,
-      "zh": "打开列表中新增的 methanol_9.cub。",
-      "en": "Open methanol_9.cub in the local file list."
+      "zh": "导入后，点列表中新增的 CUBE 文件。",
+      "en": "Tap the new CUBE file in the list."
     },
     {
       "start": 86.9,
@@ -176,8 +176,8 @@
     {
       "start": 108,
       "end": 112.9,
-      "zh": "接下来打开已导入的卟啉镁波函数 porphyrin.mwfn。",
-      "en": "Now open porphyrin.mwfn, a separately imported magnesium porphyrin file."
+      "zh": "再看一个更大的分子，卟啉镁。",
+      "en": "Here is a larger molecule, magnesium porphyrin."
     },
     {
       "start": 113.2,
@@ -188,20 +188,20 @@
     {
       "start": 118.2,
       "end": 123.2,
-      "zh": "选中 86 号，把等值设为 0.025。",
-      "en": "Select orbital 86 and set the isovalue to 0.025."
+      "zh": "图中选中了 HOMO，等值设为 0.025。",
+      "en": "The HOMO is shown at an isovalue of 0.025."
     },
     {
       "start": 123.6,
       "end": 129.4,
-      "zh": "在 86 和 87 号之间切换，沿用同一个等值。",
-      "en": "Switch between 86 and 87 at the same isovalue."
+      "zh": "保持等值不变，比较 HOMO 和 LUMO 的形状。",
+      "en": "Compare the HOMO and LUMO at the same isovalue."
     },
     {
       "start": 132.2,
       "end": 137.7,
-      "zh": "收起轨道列表和底部面板，在画布上拖动，旋转 87 号轨道。",
-      "en": "Hide the orbital list and bottom panel, then drag to rotate orbital 87."
+      "zh": "收起轨道列表和底部面板，拖动画布，转动分子。",
+      "en": "Hide the list and bottom panel, then drag to rotate the molecule."
     },
     {
       "start": 144.4,
